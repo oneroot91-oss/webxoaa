@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffd700;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffed4e;
+}
+
+/* Selection */
+::selection {
+  background-color: #ffd700;
+  color: #1a1a1a;
+}
+
+/* Links */
+a {
+  transition: color 0.3s ease;
+}
+
+/* Smooth transitions */
+button, input, textarea, select {
+  transition: all 0.3s ease;
+}
+
+/* Custom scrollbar for Firefox */
+* {
+  scrollbar-color: #ffd700 #1a1a1a;
+  scrollbar-width: thin;
+}
