@@ -1,7 +1,9 @@
 /** @type {import('tailwindcss').Config} */
-export default {
+module.exports = {
   content: [
     './src/**/*.{js,jsx,ts,tsx}',
+    './pages/**/*.{js,jsx,ts,tsx}',
+    './components/**/*.{js,jsx,ts,tsx}',
   ],
   theme: {
     extend: {
@@ -12,11 +14,15 @@ export default {
         'red-dark': '#991b1b',
       },
       fontFamily: {
-        sans: ['Arial', 'Helvetica', 'sans-serif'],
+        sans: ['Poppins', 'Arial', 'Helvetica', 'sans-serif'],
+        serif: ['Playfair Display', 'Georgia', 'serif'],
       },
       fontSize: {
         '7xl': '5rem',
         '8xl': '6rem',
+      },
+      spacing: {
+        '128': '32rem',
       },
     },
   },
