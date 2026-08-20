@@ -25,19 +25,20 @@ const Gallery = () => {
   };
 
   return (
-    <section id="gallery" className="py-24 px-6 bg-black border-t-4 border-red-600">
+    <section id="gallery" className="py-24 px-6 bg-black border-t-4 border-red-600/30">
       <div className="max-w-7xl mx-auto">
         <motion.h2
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           className="text-5xl lg:text-6xl font-black mb-4 text-white"
+          style={{ fontFamily: 'Playfair Display, serif' }}
         >
           GALLERY
         </motion.h2>
         <motion.div 
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}
-          className="h-2 w-32 bg-red-600 mb-16"
+          className="h-1 w-24 bg-red-600 mb-16"
         />
 
         <motion.div
@@ -53,7 +54,6 @@ const Gallery = () => {
               whileHover={{ y: -10, scale: 1.02 }}
               className="group relative overflow-hidden rounded-lg cursor-pointer border-2 border-gray-800 hover:border-red-600 transition-all"
             >
-              {/* Image */}
               <div className="relative h-64 overflow-hidden bg-gray-900">
                 <img
                   src={item.image}
@@ -63,7 +63,6 @@ const Gallery = () => {
                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all"></div>
               </div>
 
-              {/* Info Overlay */}
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 whileHover={{ opacity: 1, y: 0 }}

@@ -7,32 +7,32 @@ const Services = () => {
     {
       icon: FaCode,
       title: 'Web Development',
-      description: 'Custom websites and web applications using modern technologies and best practices.',
+      description: 'Custom websites and web applications using modern technologies. Full-stack solutions with React, Next.js, and backend integration.',
     },
     {
       icon: FaPalette,
       title: 'Graphic Design',
-      description: 'Modern, premium branding and visual designs for businesses and personal brands.',
+      description: 'Modern, premium branding and visual designs for businesses, startups, and personal brands with luxury aesthetics.',
     },
     {
       icon: FaVideo,
       title: 'Video Editing',
-      description: 'Professional video content creation, editing, and post-production services.',
+      description: 'Professional video content creation, editing, post-production, and visual effects for social media and marketing.',
     },
     {
       icon: FaCameraRetro,
       title: 'Photo Editing',
-      description: 'Professional image enhancement, retouching, and creative visual compositions.',
+      description: 'Professional image enhancement, retouching, creative compositions, and product photography editing.',
     },
     {
       icon: FaShieldAlt,
       title: 'Cybersecurity',
-      description: 'Digital security solutions, ethical hacking, and technology security consulting.',
+      description: 'Digital security solutions, ethical hacking, network security, and technology security consulting.',
     },
     {
       icon: FaChartLine,
       title: 'Digital Branding',
-      description: 'Complete brand identity and digital presence development for businesses.',
+      description: 'Complete brand identity development, digital presence strategy, and premium brand positioning.',
     },
   ];
 
@@ -50,19 +50,20 @@ const Services = () => {
   };
 
   return (
-    <section id="services" className="py-24 px-6 bg-black border-t-4 border-red-600">
+    <section id="services" className="py-24 px-6 bg-black border-t-4 border-red-600/30">
       <div className="max-w-7xl mx-auto">
         <motion.h2
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           className="text-5xl lg:text-6xl font-black mb-4 text-white"
+          style={{ fontFamily: 'Playfair Display, serif' }}
         >
           SERVICES
         </motion.h2>
         <motion.div 
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}
-          className="h-2 w-32 bg-red-600 mb-16"
+          className="h-1 w-24 bg-red-600 mb-16"
         />
 
         <motion.div
@@ -78,7 +79,7 @@ const Services = () => {
                 key={i}
                 variants={itemVariants}
                 whileHover={{ y: -10, borderColor: '#dc2626' }}
-                className="p-8 bg-gradient-to-br from-gray-900 to-black border-2 border-gray-700 rounded-lg hover:border-red-600 transition-all group"
+                className="p-8 bg-gradient-to-br from-gray-900/50 to-black border-2 border-gray-800/50 rounded-lg hover:border-red-600 transition-all group"
               >
                 <motion.div
                   whileHover={{ scale: 1.2, color: '#dc2626' }}
@@ -89,7 +90,7 @@ const Services = () => {
                 <h3 className="text-2xl font-black text-white mb-4 group-hover:text-red-600 transition-colors">
                   {service.title}
                 </h3>
-                <p className="text-gray-400 leading-relaxed">{service.description}</p>
+                <p className="text-gray-400 leading-relaxed text-sm">{service.description}</p>
               </motion.div>
             );
           })}

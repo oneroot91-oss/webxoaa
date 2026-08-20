@@ -15,19 +15,20 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 px-6 bg-gradient-to-b from-black to-red-950/30">
+    <section id="contact" className="py-24 px-6 bg-gradient-to-b from-black to-red-950/20">
       <div className="max-w-7xl mx-auto">
         <motion.h2
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           className="text-5xl lg:text-6xl font-black mb-4 text-white text-center"
+          style={{ fontFamily: 'Playfair Display, serif' }}
         >
           GET IN TOUCH
         </motion.h2>
         <motion.div 
           initial={{ scaleX: 0 }}
           whileInView={{ scaleX: 1 }}
-          className="h-2 w-32 bg-red-600 mb-16 mx-auto"
+          className="h-1 w-24 bg-red-600 mb-16 mx-auto"
         />
 
         <div className="grid lg:grid-cols-2 gap-16">
@@ -42,7 +43,7 @@ const Contact = () => {
                 <FaPhone />
               </div>
               <div>
-                <h3 className="text-2xl font-black text-white mb-2">Phone</h3>
+                <h3 className="text-2xl font-black text-white mb-2">PHONE</h3>
                 <a href="tel:+919876543210" className="text-gray-400 hover:text-red-600 transition-colors text-lg">
                   +91 98765 43210
                 </a>
@@ -54,7 +55,7 @@ const Contact = () => {
                 <FaEnvelope />
               </div>
               <div>
-                <h3 className="text-2xl font-black text-white mb-2">Email</h3>
+                <h3 className="text-2xl font-black text-white mb-2">EMAIL</h3>
                 <a href="mailto:contact@shefinxroshan.com" className="text-gray-400 hover:text-red-600 transition-colors text-lg">
                   contact@shefinxroshan.com
                 </a>
@@ -66,13 +67,13 @@ const Contact = () => {
                 <FaMapMarkerAlt />
               </div>
               <div>
-                <h3 className="text-2xl font-black text-white mb-2">Location</h3>
+                <h3 className="text-2xl font-black text-white mb-2">LOCATION</h3>
                 <p className="text-gray-400 text-lg">India</p>
               </div>
             </div>
 
             <div>
-              <h3 className="text-2xl font-black text-white mb-6">Follow Me</h3>
+              <h3 className="text-2xl font-black text-white mb-6">FOLLOW ME</h3>
               <div className="flex gap-4">
                 <motion.a
                   href="https://instagram.com/shefinxroshan"
@@ -104,10 +105,10 @@ const Contact = () => {
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             onSubmit={handleSubmit}
-            className="space-y-6 bg-gray-900/50 p-8 rounded-lg border-2 border-gray-800 hover:border-red-600 transition-all"
+            className="space-y-6 bg-gray-900/30 p-8 rounded-lg border-2 border-gray-800 hover:border-red-600 transition-all"
           >
             <div>
-              <label className="block text-white font-black mb-3 text-lg">Full Name</label>
+              <label className="block text-white font-black mb-3 text-lg">FULL NAME</label>
               <input
                 type="text"
                 value={formData.name}
@@ -118,7 +119,7 @@ const Contact = () => {
             </div>
 
             <div>
-              <label className="block text-white font-black mb-3 text-lg">Email</label>
+              <label className="block text-white font-black mb-3 text-lg">EMAIL</label>
               <input
                 type="email"
                 value={formData.email}
@@ -129,7 +130,7 @@ const Contact = () => {
             </div>
 
             <div>
-              <label className="block text-white font-black mb-3 text-lg">Message</label>
+              <label className="block text-white font-black mb-3 text-lg">MESSAGE</label>
               <textarea
                 value={formData.message}
                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -144,7 +145,7 @@ const Contact = () => {
               type="submit"
               className="w-full px-6 py-4 bg-red-600 text-white font-black text-lg rounded transition-all hover:bg-red-700"
             >
-              {submitted ? '✓ Message Sent!' : 'SEND MESSAGE'}
+              {submitted ? '✓ MESSAGE SENT!' : 'SEND MESSAGE'}
             </motion.button>
           </motion.form>
         </div>
