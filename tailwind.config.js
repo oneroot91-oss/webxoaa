@@ -6,13 +6,17 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: '#1a1a1a',
-        secondary: '#2d2d2d',
-        accent: '#ffd700',
-        text: '#ffffff',
+        primary: '#000000',
+        secondary: '#1a1a1a',
+        accent: '#dc2626',
+        'red-dark': '#991b1b',
       },
       fontFamily: {
-        sans: ['Inter', 'sans-serif'],
+        sans: ['Arial', 'Helvetica', 'sans-serif'],
+      },
+      fontSize: {
+        '7xl': '5rem',
+        '8xl': '6rem',
       },
     },
   },
